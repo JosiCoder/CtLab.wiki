@@ -1,9 +1,9 @@
 This repository contains libraries and tools intended to be used with the [c't-Lab](https://www.heise.de/ct/projekte/machmit/ctlab), a modular electronics laboratory published by a German computer magazine named [c't](https://www.heise.de/ct/).
 
-This is the official project homepage (German-only):
-* [c't-Lab project page](https://www.heise.de/ct/projekte/machmit/ctlab)
+The projects available here are written in C# based on [Mono](http://www.mono-project.com/), using [MonoDevelop](http://www.monodevelop.com/), and are currently being developed on Ubuntu 16.04. As they were originally developed on Windows using older versions of Visual Studio and the .NET framework, it should not be a big issue to get the code running on Windows as well.
 
-Some more information related to the [c't-Lab](https://www.heise.de/ct/projekte/machmit/ctlab) can be obtained here (German-only):
+Some more information related to the c't-Lab can be obtained here (German-only):
+* [Official c't-Lab project homepage ](https://www.heise.de/ct/projekte/machmit/ctlab)
 * [Thoralt's c't-Lab Wiki](http://www.thoralt.de/wiki/)
 * [Thoralt's c't-Lab Forum](http://www.thoralt.de/phpbb/)
 
