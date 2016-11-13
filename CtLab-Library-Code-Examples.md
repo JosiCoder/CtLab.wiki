@@ -1,4 +1,4 @@
-Here are some code examples to demonstrate how the [CtLab Library](../CtLab-Library) is typically used.
+Here are some code examples to demonstrate how the [CtLab Library](CtLab-Library) is typically used.
 
 # Samples on the Device Level
 These samples show how device-specific interfaces are used. They are related to the **FPGA Lab**. However, similar interfaces can be easily developed for other devices.
