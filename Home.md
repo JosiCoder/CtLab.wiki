@@ -6,7 +6,7 @@ The VHDL projects are currently being developed using Xilinx ISE 11.1 on Ubuntu 
 
 Detailed information about the projects is provided here (German-only at the moment):
 * [CtLab Library](https://www.mikrocontroller.net/articles/CtLab_Library)
-* [CtLab FPGA SigLab](https://www.mikrocontroller.net/articles/CtLab_Library)
+* [CtLab FPGA SigLab](https://www.mikrocontroller.net/articles/CtLab_FPGA_SigLab)
 
 Some more information related to the c't-Lab can be obtained here (German-only):
 * [Official c't-Lab project homepage](https://www.heise.de/ct/projekte/machmit/ctlab)
