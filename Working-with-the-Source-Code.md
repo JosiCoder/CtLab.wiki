@@ -22,3 +22,15 @@ The VHDL projects are currently being developed using Xilinx ISE 11.1 on Xubuntu
 * SpecsFor (including NUnit, Moq, ExpectedObjects, and Should), only for unit test projects
 * GtkSharp, only for the project containing the frontend views
 
+# Build
+
+To build the software running on the PC side (i.e. not the VHDL part), do the following steps:
+
+* Clone the repository recursively as it contains Git submodules: `git clone --recursive https://github.com/JosiCoder/CtLab.git`
+* Load the library solution (CtLabLibrary.sln), this also downloads all its dependencies from NuGet as necessary.
+* Build the solution and run all its unit tests.
+* Optionally, do some manual tests using the included TextConsole. You might have to adjust the name of the serial port.
+* The frontend solution (CtLabFrontend.sln) depends on the output of the library solution, thus ensure that its available via the path Dependencies/CtLabLibrary relative to the folder containing CtLabFrontend.sln. The easiest way to achieve this on Linux: Create a folder named Dependencies, change into it, and create a symbolic link like that: `ln -s ../../Library/output/Debug/ CtLabLibrary`.
+* Load the frontend solution (CtLabFrontend.sln), this also downloads all its dependencies from NuGet as necessary.
+* Build the solution and run all its unit tests.
+* Optionally, do some manual tests using the included UI. You might have to adjust the name of the serial port.
