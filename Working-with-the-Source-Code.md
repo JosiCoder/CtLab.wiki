@@ -29,8 +29,13 @@ To build the software running on the PC side (i.e. not the VHDL part), do the fo
 * Clone the repository recursively as it contains Git submodules: `git clone --recursive https://github.com/JosiCoder/CtLab.git`
 * Load the library solution (CtLabLibrary.sln), this also downloads all its dependencies from NuGet as necessary.
 * Build the solution and run all its unit tests.
-* Optionally, do some manual tests using the included TextConsole. You might have to adjust the name of the serial port.
+* Optionally, do some manual tests using the included TextConsole. You might have to adjust the name of the serial port (see below).
 * The frontend solution (CtLabFrontend.sln) depends on the output of the library solution, thus ensure that its available via the path Dependencies/CtLabLibrary relative to the folder containing CtLabFrontend.sln. The easiest way to achieve this on Linux: Create a folder named Dependencies, change into it, and create a symbolic link like that: `ln -s ../../Library/output/Debug/ CtLabLibrary`.
 * Load the frontend solution (CtLabFrontend.sln), this also downloads all its dependencies from NuGet as necessary.
 * Build the solution and run all its unit tests.
-* Optionally, do some manual tests using the included UI. You might have to adjust the name of the serial port.
+* Optionally, do some manual tests using the included UI. You might have to adjust the name of the serial port (see below).
+
+# Configuration
+
+You have to set the name of the serial port according to your local environment in order to access your c't-Lab hardware.
+Typical port names are **COM1** on Windows or **/dev/ttyS0** on Linux. Even if you connect your c't-Lab via USB, it is accessed via a virtual serial port. Thus, from the software's perspective, there is no difference between a USB and a serial connection. When using USB, you will often see **COM3** on Windows or **/dev/ttyUSB0** on Linux. Within the software, the serial port is set to **/dev/ttyUSB0** by default.
