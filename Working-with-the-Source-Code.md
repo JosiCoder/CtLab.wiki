@@ -6,7 +6,7 @@ For creating the UI views' XML description files, [Glade](https://glade.gnome.or
 
 Some diagrams are being created with [Dia](http://live.gnome.org/Dia) (optional).
 
-For all products mentioned so far, the versions from the repository of Xubuntu 16.04 are sufficient. Installing the packages monodevelop, monodevelop-nunit, monodevelop-versioncontrol, monodevelop-database, monodoc-browser, glade, and dia is recommended. The versions used here are as follows:
+For all products mentioned so far, the versions from the repository of Xubuntu 16.04 are sufficient. Installing the packages git, monodevelop, monodevelop-nunit, monodevelop-versioncontrol, monodoc-browser, glade, and dia is recommended. The versions used here are as follows:
 
 * Mono 4.2.1 (can be obtained with `mono --version` or `mcs --version`. More details on [Mono versioning](http://www.mono-project.com/docs/about-mono/versioning/).
 * MonoDevelop 5.10
@@ -30,7 +30,7 @@ To build the software running on the PC side (i.e. not the VHDL part), do the fo
 * Load the library solution (CtLabLibrary.sln), this also downloads all its dependencies from NuGet as necessary.
 * Build the solution and run all its unit tests.
 * Optionally, do some manual tests using the included TextConsole. You might have to adjust the name of the serial port (see below).
-* The frontend solution (CtLabFrontend.sln) depends on the output of the library solution, thus ensure that its available via the path Dependencies/CtLabLibrary relative to the folder containing CtLabFrontend.sln. The easiest way to achieve this on Linux: Create a folder named Dependencies, change into it, and create a symbolic link like that: `ln -s ../../Library/output/Debug/ CtLabLibrary`.
+* The frontend solution (CtLabFrontend.sln) depends on the output of the library solution, thus ensure that it is available via the path Dependencies/CtLabLibrary relative to the folder containing CtLabFrontend.sln. The easiest way to achieve this on Linux: Create a folder named Dependencies, change into it, and create a symbolic link like that: `ln -s ../../Library/output/Debug/ CtLabLibrary`.
 * Load the frontend solution (CtLabFrontend.sln), this also downloads all its dependencies from NuGet as necessary.
 * Build the solution and run all its unit tests.
 * Optionally, do some manual tests using the included UI. You might have to adjust the name of the serial port (see below).
