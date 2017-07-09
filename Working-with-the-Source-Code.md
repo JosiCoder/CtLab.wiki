@@ -37,5 +37,4 @@ To build the software running on the PC side (i.e. not the VHDL part), do the fo
 
 # Configuration
 
-You have to set the name of the serial port according to your local environment in order to access your c't-Lab hardware.
-Typical port names are **COM1** on Windows or **/dev/ttyS0** on Linux. Even if you connect your c't-Lab via USB, it is accessed via a virtual serial port. Thus, from the software's perspective, there is no difference between a USB and a serial connection. When using USB, you will often see **COM3** on Windows or **/dev/ttyUSB0** on Linux. Within the software, the serial port is set to **/dev/ttyUSB0** by default.
+You have to set the name of the serial port according to your local environment in order to access your c't-Lab hardware. Typical port names are **COM1** on Windows or **/dev/ttyS0** on Linux. Even if you connect your c't-Lab via USB, it is accessed via a virtual serial port. Thus, from the software's perspective, there is no difference between a USB and a serial connection. When using USB, you will often see **COM3** on Windows or **/dev/ttyUSB0** on Linux. Within the software, the serial port is set to **/dev/ttyUSB0** by default. If you do not want to use hardware at all, you can set the serial port to **Simulated**.
