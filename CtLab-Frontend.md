@@ -5,5 +5,3 @@ The **CtLab Frontend** is a graphical user interface written in C# and based on 
 * The **Views** part provides generic and device-specific views, based on Gtk# 3. Currently, the only device-specific views are those for the [CtLab FPGA SigLab](CtLab-FPGA-SigLab).
 
 * The **Main** part provides the application startup and lifecycle control and ties all the other stuff together.
-
-Please note that currently the **Views** and **Main** parts are not yet separated.
