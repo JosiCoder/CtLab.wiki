@@ -19,7 +19,7 @@ The software was also tested on the Raspberry Pi. As .NET assemblies are portabl
 * MonoDevelop 4.0.12
 * Glade 3.18
 
-The VHDL projects are currently being developed using Xilinx ISE 11.1 on Xubuntu 16.04 as well but Xilinx ISE 11.1 is also available for Windows.
+The VHDL projects are currently being developed using Xilinx ISE 11.1 on Xubuntu 16.04 (Xilinx ISE is also available for Windows).
 
 # Dependencies
 
@@ -43,6 +43,20 @@ To build the software running on the PC side (i.e. not the VHDL part), do the fo
 * Optionally, do some manual tests using the included UI. You might have to adjust the name of the serial port (see below).
 
 Instead of building from within MonoDevelop, you also can use the build scripts located in the solutions' folders. Build the library solution first, followed by the frontend solution.
+
+## Problems when compiling on a Raspberry Pi
+
+Depending on your locale, you might get a CS0589 compiler error. In this case, ensure that your LANG environment variable is not set, then run your build or IDE. E.g.:
+
+
+```
+me@raspberrypi ~/ctlab $ echo $LANG
+de_DE.UTF-8
+me@raspberrypi ~/ctlab $ unset LANG
+me@raspberrypi ~/ctlab $ monodevelop &
+```
+
+You can gain more information e.g. from this [Xamarin Bugzilla Item](https://bugzilla.xamarin.com/show_bug.cgi?id=7938#c46) (especially comment 46).
 
 # Configuration
 
