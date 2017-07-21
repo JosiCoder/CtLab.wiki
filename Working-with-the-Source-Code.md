@@ -12,6 +12,13 @@ For all products mentioned so far, the versions from the repository of Xubuntu 1
 * MonoDevelop 5.10
 * Glade 3.18
 
+The software was also tested on the Raspberry Pi. As .NET assemblies are portable, you can build the software either on your PC or on the Raspberry Pi. The versions used on the Raspberry Pi are:
+
+* Raspbian 8 (Jessie)
+* Mono 3.2.8
+* MonoDevelop 4.0.12
+* Glade 3.18
+
 The VHDL projects are currently being developed using Xilinx ISE 11.1 on Xubuntu 16.04 as well but Xilinx ISE 11.1 is also available for Windows.
 
 # Dependencies
