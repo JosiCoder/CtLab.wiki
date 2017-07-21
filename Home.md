@@ -1,8 +1,8 @@
 This repository contains libraries and tools intended to be used with the [c't-Lab](https://www.heise.de/ct/projekte/machmit/ctlab), a modular electronics laboratory published by a German computer magazine named [c't](https://www.heise.de/ct/).
 
 Detailed information about the projects is provided here (German-only at the moment):
-* [CtLab Library](https://www.mikrocontroller.net/articles/CtLab_Library)
-* [CtLab FPGA SigLab](https://www.mikrocontroller.net/articles/CtLab_FPGA_SigLab)
+* [CtLab Library Details](https://www.mikrocontroller.net/articles/CtLab_Library)
+* [CtLab FPGA SigLab Details](https://www.mikrocontroller.net/articles/CtLab_FPGA_SigLab)
 
 Some more information related to the c't-Lab can be obtained here (German-only):
 * [Official c't-Lab project homepage](https://www.heise.de/ct/projekte/machmit/ctlab)
