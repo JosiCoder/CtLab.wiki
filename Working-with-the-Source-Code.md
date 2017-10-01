@@ -21,7 +21,7 @@ The software was also tested on the Raspberry Pi. As .NET assemblies are portabl
 
 The VHDL projects are currently being developed using Xilinx ISE 11.1 on Xubuntu 16.04 (Xilinx ISE is also available for Windows).
 
-# Dependencies
+## Dependencies
 
 3rd party components used within the C# projects are installed from NuGet. They will be downloaded automatically as soon as you open a solution for the first time (thus, loading takes a bit longer then). These dependencies are:
 
@@ -31,9 +31,21 @@ The VHDL projects are currently being developed using Xilinx ISE 11.1 on Xubuntu
 
 # Build
 
+Clone the repository recursively as it contains Git submodules: `git clone --recursive https://github.com/JosiCoder/CtLab.git`
+
+## Building the FPGA Configuration
+
+To build the programming file for the FPGA, do the following steps:
+
+* Load the "FPGA SigGen" project (FPGA SigGen.xise) into Xilinx ISE.
+* Ensure that the SPI connections (internal and/or external) that you intend to use are activated within the main VHDL module (Main.vhd). There are two constant definitions for this (_use_internal_spi_ and _use_external_spi_). When you work with the c't-Lab FPGA device via its on-board controller, you typically only need the internal connection. The external connection can be used to connect an SPI master (e.g. a Raspberry Pi) directly to the board's FPGA.
+
+* Generate the programming file.
+
+## Building the Client Software
+
 To build the software running on the PC side (i.e. not the VHDL part), do the following steps:
 
-* Clone the repository recursively as it contains Git submodules: `git clone --recursive https://github.com/JosiCoder/CtLab.git`
 * Load the library solution (CtLabLibrary.sln), this also downloads all its dependencies from NuGet as necessary.
 * Build the solution and run all its unit tests.
 * Optionally, do some manual tests using the included TestConsole. You might have to adjust the name of the serial port (see below).
@@ -44,10 +56,9 @@ To build the software running on the PC side (i.e. not the VHDL part), do the fo
 
 Instead of building from within MonoDevelop, you also can use the build scripts located in the solutions' folders. Build the library solution first, followed by the frontend solution.
 
-## Problems when compiling on a Raspberry Pi
+### Problems when compiling on a Raspberry Pi
 
 Depending on your locale, you might get a CS0589 compiler error. In this case, ensure that your LANG environment variable is not set, then run your build or IDE. E.g.:
-
 
 ```
 me@raspberrypi ~/ctlab $ echo $LANG
@@ -61,3 +72,4 @@ You can gain more information e.g. from this [Xamarin Bugzilla Item](https://bug
 # Configuration
 
 You have to set the name of the serial port according to your local environment in order to access your c't-Lab hardware. Typical port names are **COM1** on Windows or **/dev/ttyS0** on Linux. Even if you connect your c't-Lab via USB, it is accessed via a virtual serial port. Thus, from the software's perspective, there is no difference between a USB and a serial connection. When using USB, you will often see **COM3** on Windows or **/dev/ttyUSB0** on Linux. Within the software, the serial port is set to **/dev/ttyUSB0** by default. If you do not want to use hardware at all, you can set the serial port to **Simulated**.
+____
