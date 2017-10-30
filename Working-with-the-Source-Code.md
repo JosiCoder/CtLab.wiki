@@ -49,12 +49,18 @@ To build the software running on the PC side (i.e. not the VHDL part), do the fo
 * Load the library solution (CtLabLibrary.sln), this also downloads all its dependencies from NuGet as necessary.
 * Build the solution and run all its unit tests.
 * Optionally, do some manual tests using the included TestConsole. You might have to adjust the name of the serial port (see below).
-* The frontend solution (CtLabFrontend.sln) depends on the output of the library solution, thus ensure that it is available via the path Dependencies/CtLabLibrary relative to the folder containing CtLabFrontend.sln. The easiest way to achieve this on Linux: Create a folder named Dependencies, change into it, and create a symbolic link like that: `ln -s ../../Library/output/Release/ CtLabLibrary`.
+* The frontend solution (CtLabFrontend.sln) depends on the output of the library solution, thus ensure that it is available via the path Dependencies/CtLabLibrary relative to the folder containing CtLabFrontend.sln. The easiest way to achieve this on Linux: Create a folder named Dependencies, change into it, and create a symbolic link like that:
+`ln -s ../../Library/output/Release/ CtLabLibrary`.
 * Load the frontend solution (CtLabFrontend.sln), this also downloads all its dependencies from NuGet as necessary. For the first time, you will get a notification that the Gtk# designer of MonoDevelop will be deactivated. As you do not need it, accept this and proceed.
 * Build the solution and run all its unit tests.
 * Optionally, do some manual tests using the included UI. You might have to adjust the name of the serial port (see below).
 
 Instead of building from within MonoDevelop, you also can use the build scripts located in the solutions' folders. Build the library solution first, followed by the frontend solution.
+
+If you run the client software on a Raspberry Pi, you can connect it directly to the FPGA using its SPI interface. In this case, there are some additional steps to do:
+
+* In the SpiNativeWrapper folder, use the Makefile to build a native wrapper library by simply typing: `make`
+* Copy the resulting libinterop.so file to the folder where your executables reside. This library uses the SPI device files of your Raspberry Pi to access the SPI interface. You must connect the MOSI, MISO, SCLK as well as the CE0 and CE1 pins properly. CE0 must be connected to RS and CE1 to DS. Ensure that your FPGA configuration matches that wiring.
 
 ### Problems when compiling on a Raspberry Pi
 
