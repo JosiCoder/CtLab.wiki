@@ -49,13 +49,15 @@ To build the software running on the PC side (i.e. not the VHDL part), do the fo
 * Load the library solution (CtLabLibrary.sln), this also downloads all its dependencies from NuGet as necessary.
 * Build the solution and run all its unit tests.
 * Optionally, do some manual tests using the included TestConsole. You might have to adjust the name of the serial port (see below).
+* The output of the solution is copied to a folder named Deployment.
 * The frontend solution (CtLabFrontend.sln) depends on the output of the library solution, thus ensure that it is available via the path Dependencies/CtLabLibrary relative to the folder containing CtLabFrontend.sln. The easiest way to achieve this on Linux: Create a folder named Dependencies, change into it, and create a symbolic link like that:
-`ln -s ../../Library/output/Release/ CtLabLibrary`.
+`ln -s ../../Library/Deployment/ CtLabLibrary`.
 * Load the frontend solution (CtLabFrontend.sln), this also downloads all its dependencies from NuGet as necessary. For the first time, you will get a notification that the Gtk# designer of MonoDevelop will be deactivated. As you do not need it, accept this and proceed.
 * Build the solution and run all its unit tests.
 * Optionally, do some manual tests using the included UI. You might have to adjust the name of the serial port (see below).
+* The output of the solution is copied to a folder named Deployment.
 
-Instead of building from within MonoDevelop, you also can use the build scripts located in the solutions' folders. Build the library solution first, followed by the frontend solution.
+Instead of building from within MonoDevelop, you also can use the build scripts located in the solutions' folders. Build and deploy the library solution first, followed by the frontend solution.
 
 If you run the client software on a Raspberry Pi, you can connect it directly to the FPGA using its SPI interface. In this case, there are some additional steps to do:
 
